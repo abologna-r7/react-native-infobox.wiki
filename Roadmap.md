@@ -5,4 +5,4 @@
 * Better code documentation.
 * Add action buttons for the infoboxes.
 * Add header and footer sections.
-* Add more styles for alert, warning, ... type of infoboxes.
+* ~~Add more styles for alert, warning, ... type of infoboxes.~~ (Done in version 0.1.5)
